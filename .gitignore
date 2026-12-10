@@ -1,0 +1,31 @@
+# Local environments and secrets
+.venv/
+.env
+.env.*
+!.env.example
+.secrets/
+*vault-pass*
+*.pem
+*.key
+
+# Ansible runtime files
+*.retry
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Infrastructure credentials and state
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+kubeconfig
+kubeconfig.*
+
+# macOS
+.DS_Store
+
+# Local connection settings
+.vscode/sftp.json
